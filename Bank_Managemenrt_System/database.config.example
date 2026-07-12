@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Live SQL Server configuration for TrustBank.
+  1. Copy this file to database.config (same folder as Bank_Managemenrt_System.exe).
+  2. Replace YOUR_SERVER, YOUR_USER, and YOUR_PASSWORD with your values.
+  3. Set DatabaseProfile to Production in Bank_Managemenrt_System.exe.config for live deployments.
+  4. Do NOT commit database.config to source control.
+
+  Alternative: set environment variables instead of this file:
+    TRUSTBANK_DB_SERVER, TRUSTBANK_DB_NAME, TRUSTBANK_DB_USER, TRUSTBANK_DB_PASSWORD
+  Or a single TRUSTBANK_DB_CONNECTION with the full connection string.
+-->
+<connectionStrings>
+  <add name="BankDb"
+       connectionString="Data Source=YOUR_SERVER;Initial Catalog=TrustBank;User ID=YOUR_USER;Password=YOUR_PASSWORD;Encrypt=True;TrustServerCertificate=False;MultipleActiveResultSets=True"
+       providerName="System.Data.SqlClient" />
+</connectionStrings>

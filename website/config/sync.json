@@ -1,0 +1,5 @@
+{
+  "provider": "jsonblob",
+  "url": "https://jsonblob.com/api/jsonBlob/019f50f9-85c4-70c9-b2c5-65c508543f5a",
+  "note": "Shared TrustBank database sync endpoint used by all installed PCs"
+}

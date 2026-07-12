@@ -1,0 +1,6 @@
+﻿{
+    "published":  "2026-07-11T11:40:43.6530804Z",
+    "version":  "1.4.0",
+    "setupUrl":  "https://trusstbank.netlify.app/downloads/TrustBank_Setup.exe",
+    "notes":  "v1.4.0 - shared PC sync, loan management, fixed symbols, deposit/withdraw source+destination."
+}

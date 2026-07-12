@@ -1,0 +1,2 @@
+# Ignore LocalDB redistributable (large MSI downloaded by package-release.ps1)
+installer/redist/*.msi

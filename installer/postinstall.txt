@@ -1,0 +1,14 @@
+TrustBank 1.4.0 is ready.
+
+- Fixed garbled symbols in the app UI
+- Employee Deposit/Withdraw require Source + Destination accounts
+- Admin Loans: Give Loan, Edit, Record Payment, set Guarantor
+- Client Today Deposit / Today Withdrawal show real today totals
+- Shared cloud sync: users and totals stay the same across PCs
+
+Sign in:
+  Admin:    admin / admin123
+  Employee: employee / employee123
+  Client:   client / client123
+
+Download: https://trusstbank.netlify.app/

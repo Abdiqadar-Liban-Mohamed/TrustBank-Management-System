@@ -1,0 +1,13 @@
+# TrustBank download site — Render Static Site (free)
+# Dashboard: New → Static Site
+# Root Directory: website
+# Build Command: (leave empty)
+# Publish Directory: .
+
+services:
+  - type: web
+    name: trustbank-download
+    runtime: static
+    rootDir: website
+    buildCommand: ""
+    staticPublishPath: .

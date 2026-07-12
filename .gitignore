@@ -1,0 +1,39 @@
+# Live database credentials — never commit this file
+database.config
+**/database.config
+
+# Netlify personal access token (optional, for automatic deploy)
+.netlify-token
+.netlify-ticket
+
+# Build output
+bin/
+obj/
+dist/
+.dist/
+tools/
+
+# LocalDB redistributable (downloaded by package-release.ps1)
+installer/redist/*.msi
+
+# Logs / temp
+db_error.log
+**/db_error.log
+*.user
+*.tmp
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# Large release binaries (built by package-release.ps1)
+website/downloads/*
+!website/downloads/.gitkeep
+
+# Generated presentation binaries
+presentation/*.pptx
+presentation/TrustBank_Defense.pptx
